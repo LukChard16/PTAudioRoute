@@ -1,0 +1,9 @@
+Package: com.123bnb.ptaudioroute
+Name: PTAudioRoute
+Version: 0.3.4
+Architecture: iphoneos-arm64e
+Description: 按 App 指定音频输出路由。控制中心模块为当前 App 选择扬声器 / 蓝牙 / CarPlay，配一次永久生效；退出该 App 自动恢复原路由；未配置的 App 完全不干预。
+Maintainer: 123bnb
+Author: 123bnb
+Section: Tweaks
+Depends: mobilesubstrate, com.opa334.ccsupport (>= 1.3.12)
